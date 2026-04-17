@@ -1,2 +1,5 @@
 # miniguia-estudos-notebooklm
-README.md[JetBrains Mono]https://www.jetbrains.com/lp/mono/)
+[JetBrains Mono](https://google.com)
+[Fira Code](https://google.com)
+[Source Code Pro](https://google.com)
+[Roboto Mono](https://google.com)
